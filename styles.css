@@ -1,0 +1,68 @@
+html {
+    scroll-behavior: smooth;
+    background: #ffffff
+}
+
+body {
+    font-family: 'Manrope', sans-serif;
+    overflow-x: hidden;
+    font-size: 15px;
+    max-width: 480px;
+    margin: 0 auto;
+    padding-bottom: 70px;
+}
+
+.hader {
+    position: relative;
+    width: 480px;
+    height: 834px;
+    background: #C3A8BB;
+}
+
+
+.shapka {
+    position: absolute;
+    width: 480px;
+    height: 40px;
+    left: 0px;
+    top: 0px;
+}
+
+.baner {
+    position: absolute;
+    width: 324px;
+    height: 21px;
+    left: calc(50% - 324px/2);
+    top: calc(50% - 21px/2 - 0.5px);
+    border-radius: 33px;
+}
+
+.baner::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: 33px;
+    background: linear-gradient(90deg, #EAD8C2 0%, #847A6D 100%);
+    border: 2px solid #000000;
+    box-shadow: 0 0 0 1px #000000;
+
+    filter: url('#wavy');
+    z-index: 0;
+}
+
+.text-baner {
+    position: absolute;
+    text-align: center;
+    width: 267px;
+    height: 8px;
+    left: calc(50% - 267px/2 + 2.5px);
+    top: calc(50% - 8px/2 - 0.5px);
+
+    font-family: 'Abhaya Libre ExtraBold';
+    font-style: normal;
+    font-weight: 800;
+    font-size: 7px;
+    line-height: 8px;
+    color: #FFFFFF;
+
+}
